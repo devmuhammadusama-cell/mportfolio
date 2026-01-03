@@ -1,0 +1,69 @@
+PORTFOLIO IMAGE REPLACEMENT GUIDE
+==================================
+
+This file lists all images that need to be replaced with actual project screenshots.
+
+PROJECT THUMBNAIL IMAGES (in images/ folder):
+------------------------------------------------
+1. costsage-marketing.jpg
+   → Replace with screenshot of: https://costsage.ai/
+   → Project: CostSage AI - Marketing Website
+
+2. costsage-dashboard.jpg
+   → Replace with screenshot of: https://app.costsage.ai/
+   → Project: CostSage AI - Application Dashboard
+
+3. vulcan-platform.jpg
+   → Replace with screenshot of: https://vulcanforged.com/
+   → Project: Vulcan Forged - Main Platform
+
+4. vulcan-earnings.jpg
+   → Replace with screenshot of: https://earn.vulcanforged.com/
+   → Project: Vulcan Forged - Earnings Platform
+
+5. elysium-network.jpg
+   → Replace with screenshot of: https://elysiumchain.tech/
+   → Project: Elysium Chain - Network Website
+
+6. elysium-swap.jpg
+   → Replace with screenshot of: https://swap.elysiumchain.tech/
+   → Project: Elysium Chain - Token Swap dApp
+
+7. elysium-wallet.jpg
+   → Replace with screenshot of: https://wallet.elysiumchain.tech/
+   → Project: Elysium Chain - Wallet
+
+8. hensis-platform.jpg
+   → Replace with screenshot of: https://hensis-dev.intellico.works/
+   → Project: Hensis Platform (AI-Enabled Enterprise App)
+
+BLOG IMAGES (in images/ folder):
+----------------------------------
+1. blog-react-performance.jpg
+   → Replace with image related to: React.js performance optimization
+   → Blog Post: "Optimizing React Performance: Code Splitting & Lazy Loading"
+
+2. blog-ai-automation.jpg
+   → Replace with image related to: AI automation, n8n workflows
+   → Blog Post: "AI-Powered Automation with n8n: Building Smart Workflows"
+
+3. blog-blockchain-web3.jpg
+   → Replace with image related to: Blockchain, Web3, DeFi development
+   → Blog Post: "Building DeFi dApps: React + Web3 Integration Guide"
+
+PERSONAL IMAGES (Optional - update when available):
+---------------------------------------------------
+- about-1.jpg (About section image)
+- author.png (Hire me section image)
+- bg_1.jpg, bg_2.jpg (Hero section background images)
+
+INSTRUCTIONS:
+-------------
+1. Take screenshots of each live project website
+2. Crop/resize to appropriate dimensions (recommended: 800x600px or similar)
+3. Save with the exact filenames listed above
+4. Place all images in the images/ folder
+5. Refresh the portfolio page to see updated images
+
+NOTE: All HTML references are already updated and ready. Just replace the image files!
+

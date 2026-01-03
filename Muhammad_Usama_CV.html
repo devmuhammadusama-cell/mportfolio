@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Usama - CV</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Arial', 'Helvetica', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #fff;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #fff;
+        }
+        .header {
+            text-align: center;
+            padding: 30px 0;
+            border-bottom: 3px solid #667eea;
+            margin-bottom: 30px;
+        }
+        .header h1 {
+            font-size: 36px;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        .header h2 {
+            font-size: 20px;
+            color: #666;
+            font-weight: normal;
+            margin-bottom: 15px;
+        }
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            font-size: 14px;
+            color: #555;
+        }
+        .contact-info span {
+            margin: 0 10px;
+        }
+        .section {
+            margin-bottom: 30px;
+        }
+        .section-title {
+            font-size: 24px;
+            color: #667eea;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+        .professional-summary {
+            text-align: justify;
+            line-height: 1.8;
+            color: #444;
+        }
+        .experience-item, .project-item {
+            margin-bottom: 25px;
+            padding-left: 20px;
+            border-left: 3px solid #e0e0e0;
+            padding-bottom: 15px;
+        }
+        .experience-item:last-child, .project-item:last-child {
+            border-left: none;
+        }
+        .job-title {
+            font-size: 18px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 5px;
+        }
+        .company {
+            font-size: 16px;
+            color: #667eea;
+            margin-bottom: 5px;
+        }
+        .date {
+            font-size: 14px;
+            color: #888;
+            font-style: italic;
+            margin-bottom: 10px;
+        }
+        .responsibilities {
+            list-style: none;
+            padding-left: 0;
+        }
+        .responsibilities li {
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+            color: #444;
+        }
+        .responsibilities li:before {
+            content: "▸";
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+        }
+        .project-title {
+            font-size: 18px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 5px;
+        }
+        .project-url {
+            font-size: 14px;
+            color: #667eea;
+            margin-bottom: 8px;
+        }
+        .project-url a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        .project-url a:hover {
+            text-decoration: underline;
+        }
+        .project-type {
+            font-size: 14px;
+            color: #888;
+            font-style: italic;
+            margin-bottom: 8px;
+        }
+        .project-description {
+            color: #444;
+            margin-bottom: 8px;
+        }
+        .project-tech {
+            font-size: 13px;
+            color: #666;
+            margin-top: 5px;
+        }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .skill-category {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+        }
+        .skill-category h4 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+        .skill-category ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        .skill-category li {
+            padding: 5px 0;
+            color: #444;
+        }
+        .education {
+            margin-bottom: 20px;
+        }
+        .education-degree {
+            font-size: 18px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 5px;
+        }
+        .education-school {
+            font-size: 16px;
+            color: #667eea;
+            margin-bottom: 5px;
+        }
+        .education-date {
+            font-size: 14px;
+            color: #888;
+            font-style: italic;
+        }
+        @media print {
+            body {
+                padding: 0;
+            }
+            .section {
+                page-break-inside: avoid;
+            }
+            .experience-item, .project-item {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Muhammad Usama</h1>
+            <h2>Full-Stack Developer | AI Automation Expert</h2>
+            <div class="contact-info">
+                <span>📧 devmuhammadusama@gmail.com</span>
+                <span>📱 +92 3085705687</span>
+                <span>🔗 linkedin.com/in/devmuhammadusama</span>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Professional Summary</h2>
+            <p class="professional-summary">
+                Full-Stack Developer and AI Automation Expert with 5+ years of experience building scalable, responsive, and high-performance web applications. Strong expertise in React.js, modern UI systems, SaaS platforms, blockchain interfaces, and AI-powered automation workflows using n8n. Demonstrated ability to optimize performance, write clean and maintainable code, and collaborate in cross-functional teams to deliver robust, user-centric solutions.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Experience</h2>
+            
+            <div class="experience-item">
+                <div class="job-title">Software Engineer – Frontend Developer</div>
+                <div class="company">Vaival Technologies</div>
+                <div class="date">August 2020 – Present</div>
+                <ul class="responsibilities">
+                    <li>Spearheaded the development of scalable, high-performance frontend applications using HTML, CSS, SCSS, and JavaScript, enhancing overall site speed and structure.</li>
+                    <li>Architected responsive, accessible web interfaces using Bootstrap and Tailwind CSS, increasing cross-device consistency and reducing bounce rates by 15%.</li>
+                    <li>Integrated Chakra UI and Base UI into React ecosystems, building cohesive, reusable UI systems that accelerated development time by 20%.</li>
+                    <li>Optimized web performance through lazy loading, code splitting, and cross-browser testing, reducing average load time by 25%.</li>
+                    <li>Modularized SCSS codebases with mixins and variables, improving maintainability and reducing styling conflicts.</li>
+                    <li>Researched and adopted emerging technologies such as Next.js and new CSS methodologies, enhancing team productivity and UI innovation.</li>
+                    <li>Developed enterprise-grade frontend applications using React.js, JavaScript, SCSS, Tailwind CSS, and Chakra UI.</li>
+                    <li>Built scalable UI systems, optimized performance, and improved accessibility across platforms.</li>
+                    <li>Collaborated with backend teams to integrate APIs and data-driven features.</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="job-title">Web Design Intern / Graphic Design Intern</div>
+                <div class="company">Vaival Technologies</div>
+                <div class="date">May 2020 – August 2020</div>
+                <ul class="responsibilities">
+                    <li>Built semantic, SEO-optimized HTML layouts, increasing organic search visibility by 18%.</li>
+                    <li>Designed responsive, mobile-first web interfaces using CSS Grid and Flexbox, improving mobile usability scores.</li>
+                    <li>Crafted custom SCSS styling and reusable design patterns to ensure consistent UI across browsers.</li>
+                    <li>Enhanced form interactivity using modern JavaScript and ES6+ features, reducing form error rate by 35%.</li>
+                    <li>Collaborated in Agile sprints to ship fully tested, pixel-perfect pages with attention to accessibility and W3C standards.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Projects</h2>
+
+            <div class="project-item">
+                <div class="project-title">CostSage AI – Marketing Website</div>
+                <div class="project-url">URL: https://costsage.ai/</div>
+                <div class="project-type">Project Type: SaaS Marketing Website</div>
+                <div class="project-description">
+                    <strong>Technology Stack:</strong> Frontend: HTML5, CSS3, JavaScript (React‑based static rendering likely), Backend: Headless CMS / API‑driven content, Hosting: Cloud‑based (AWS ecosystem)
+                </div>
+                <div class="project-description">
+                    <strong>Contribution:</strong> Developed responsive and SEO‑optimized frontend layouts. Implemented reusable UI components to present SaaS features clearly. Optimized performance and accessibility for enterprise audiences.
+                </div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-title">CostSage AI – Application Dashboard</div>
+                <div class="project-url">URL: https://app.costsage.ai/</div>
+                <div class="project-type">Project Type: SaaS Web Application (Authenticated)</div>
+                <div class="project-description">
+                    <strong>Technology Stack:</strong> Frontend: React.js, JavaScript (SPA architecture), Backend: API‑driven services (Node.js / Python‑based microservices), Database: Cloud‑managed databases (AWS‑hosted)
+                </div>
+                <div class="project-description">
+                    <strong>Contribution (Full‑Stack – React‑based Application):</strong> Developed React‑based dashboards for real‑time cloud cost analytics. Implemented state management, data visualization, and secure UI flows. Integrated frontend with backend APIs delivering AWS billing data. Collaborated on API contracts and data models to ensure accurate rendering.
+                </div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-title">Vulcan Forged – Main Platform</div>
+                <div class="project-url">URL: https://vulcanforged.com/</div>
+                <div class="project-type">Project Type: Blockchain Gaming Ecosystem Website</div>
+                <div class="project-description">
+                    <strong>Technology Stack:</strong> Frontend: React.js, JavaScript, CSS, Backend: Blockchain APIs, Node.js‑based services
+                </div>
+                <div class="project-description">
+                    <strong>Contribution (Full‑Stack – React):</strong> Developed interactive React UI for blockchain gaming features. Integrated frontend with blockchain and backend APIs. Implemented responsive layouts and optimized performance for global users.
+                </div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-title">Vulcan Forged – Earnings Platform</div>
+                <div class="project-url">URL: https://earn.vulcanforged.com/</div>
+                <div class="project-type">Project Type: Blockchain Rewards Dashboard</div>
+                <div class="project-description">
+                    <strong>Technology Stack:</strong> Frontend: React.js (SPA), Backend: Blockchain indexers and API services
+                </div>
+                <div class="project-description">
+                    <strong>Contribution (Full‑Stack – React):</strong> Built earnings dashboards using React components. Integrated wallet, rewards, and staking data via APIs. Implemented real‑time UI updates and data validation.
+                </div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-title">Elysium Chain – Main Network Website</div>
+                <div class="project-url">URL: https://elysiumchain.tech/</div>
+                <div class="project-type">Project Type: Blockchain Network Information Portal</div>
+                <div class="project-description">
+                    <strong>Technology Stack:</strong> Frontend: HTML, CSS, JavaScript (non‑SPA), Backend: Content APIs / static hosting
+                </div>
+                <div class="project-description">
+                    <strong>Contribution (Frontend‑Only):</strong> Developed structured UI sections explaining blockchain architecture. Ensured responsive design and cross‑browser compatibility.
+                </div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-title">Elysium Chain – Token Swap</div>
+                <div class="project-url">URL: https://swap.elysiumchain.tech/</div>
+                <div class="project-type">Project Type: DeFi Token Swap dApp</div>
+                <div class="project-description">
+                    <strong>Technology Stack:</strong> Frontend: React.js, Web3 libraries, Backend: Smart contracts, blockchain RPC services
+                </div>
+                <div class="project-description">
+                    <strong>Contribution (Full‑Stack – React dApp):</strong> Developed React‑based token swap interfaces. Integrated smart contract interactions via Web3 APIs. Implemented transaction validation and UI feedback.
+                </div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-title">Elysium Chain – Bridge</div>
+                <div class="project-url">URL: https://bridge.elysiumchain.tech/</div>
+                <div class="project-type">Project Type: Cross‑Chain Asset Bridge</div>
+                <div class="project-description">
+                    <strong>Technology Stack:</strong> Frontend: React.js, Backend: Blockchain relayers and APIs
+                </div>
+                <div class="project-description">
+                    <strong>Contribution (Full‑Stack – React):</strong> Built secure UI flows for cross‑chain transfers. Integrated frontend with backend bridge services.
+                </div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-title">Elysium Chain – Wallet</div>
+                <div class="project-url">URL: https://wallet.elysiumchain.tech/</div>
+                <div class="project-type">Project Type: Web‑Based Crypto Wallet</div>
+                <div class="project-description">
+                    <strong>Technology Stack:</strong> Frontend: React.js, Backend: Blockchain APIs, key‑management services
+                </div>
+                <div class="project-description">
+                    <strong>Contribution (Full‑Stack – React):</strong> Developed wallet dashboards and transaction interfaces. Integrated asset balances and transaction history.
+                </div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-title">Elysium Chain – Explorer</div>
+                <div class="project-url">URL: https://explorer.elysiumchain.tech/</div>
+                <div class="project-type">Project Type: Blockchain Explorer</div>
+                <div class="project-description">
+                    <strong>Technology Stack:</strong> Frontend: React.js, data‑driven UI, Backend: Blockchain indexer services
+                </div>
+                <div class="project-description">
+                    <strong>Contribution (Full‑Stack – React):</strong> Built data‑intensive tables and search interfaces. Integrated real‑time blockchain data APIs.
+                </div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-title">Elysium Chain – Agora (Governance)</div>
+                <div class="project-url">URL: https://agora.elysiumchain.tech/</div>
+                <div class="project-type">Project Type: Decentralized Governance Platform</div>
+                <div class="project-description">
+                    <strong>Technology Stack:</strong> Frontend: React.js, Backend: Smart contracts and governance APIs
+                </div>
+                <div class="project-description">
+                    <strong>Contribution (Full‑Stack – React):</strong> Implemented proposal and voting UI workflows. Integrated governance data from backend services.
+                </div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-title">Elysium Chain – Launchpad</div>
+                <div class="project-url">URL: https://launchpad.elysiumchain.tech/</div>
+                <div class="project-type">Project Type: Token Launch Platform</div>
+                <div class="project-description">
+                    <strong>Technology Stack:</strong> Frontend: React.js, Backend: Token sale APIs and smart contracts
+                </div>
+                <div class="project-description">
+                    <strong>Contribution (Full‑Stack – React):</strong> Developed project listing and participation interfaces. Integrated launch workflows with backend systems.
+                </div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-title">Elysium Chain – Faucet</div>
+                <div class="project-url">URL: https://faucet.elysiumchain.tech/</div>
+                <div class="project-type">Project Type: Blockchain Testnet Utility</div>
+                <div class="project-description">
+                    <strong>Technology Stack:</strong> Frontend: HTML, CSS, JavaScript, Backend: Blockchain faucet services
+                </div>
+                <div class="project-description">
+                    <strong>Contribution (Frontend‑Only):</strong> Built user‑friendly request interfaces. Implemented validation and status feedback.
+                </div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-title">Elysium Chain – Fortuna</div>
+                <div class="project-url">URL: https://fortuna.elysiumchain.tech/</div>
+                <div class="project-type">Project Type: Blockchain Utility Application</div>
+                <div class="project-description">
+                    <strong>Technology Stack:</strong> Frontend: React.js, Backend: Blockchain APIs
+                </div>
+                <div class="project-description">
+                    <strong>Contribution (Full‑Stack – React):</strong> Developed modular React components. Integrated backend services for application logic.
+                </div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-title">Hensis Platform</div>
+                <div class="project-url">URL: https://hensis-dev.intellico.works/ (In Development)</div>
+                <div class="project-type">Project Type: AI-Enabled Enterprise Web Application</div>
+                <div class="project-description">
+                    <strong>Technology Stack:</strong> Frontend: Modern JavaScript framework (React-based UI), HTML5, CSS3, Backend: Python-based backend services, AI Layer: Trained and continuously updated AI models, Automation: n8n workflow automation with AI agents, Data Handling: API-driven services and structured data pipelines
+                </div>
+                <div class="project-description">
+                    <strong>Contribution (Frontend + AI Integration):</strong> Developed scalable and responsive frontend user interfaces for enterprise workflows. Integrated frontend components with Python-based backend APIs. Collaborated with AI workflows to visualize AI-driven outputs within the UI. Designed frontend architecture to support AI-powered automation features.
+                </div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-title">AI Automation & Agent Development Using n8n (Independent Work)</div>
+                <div class="project-type">Project Type: AI Automation & Workflow Engineering (Independent / Tool-Based Expertise)</div>
+                <div class="project-description">
+                    <strong>Overview:</strong> Hands-on expertise in AI-driven automation using the n8n workflow automation platform. These AI agents are independent projects demonstrating the ability to design, implement, and maintain intelligent automation systems using AI models, APIs, and structured workflows.
+                </div>
+                <div class="project-description">
+                    <strong>Technology Stack:</strong> Automation Platform: n8n, AI Layer: AI models integrated via APIs, Workflow Definition: JSON-based automation pipelines, Backend Integration: API-driven services (Python-compatible systems)
+                </div>
+                <div class="project-description">
+                    <strong>Implemented AI Automation Agents:</strong>
+                    <ul class="responsibilities">
+                        <li>AI-Powered Content Generation & Social Publishing Pipeline - Designed automated workflow to generate content using AI models, implemented scheduled and event-driven publishing across social platforms, reduced manual content creation effort through automation.</li>
+                        <li>Advanced Analytics & Reporting Automation - Built automated pipelines to collect, process, and analyze data, generated structured analytical reports without manual intervention, enabled scalable reporting for business decision-making.</li>
+                        <li>Content Aggregation & Intelligence System - Implemented AI-driven content aggregation from multiple sources, applied intelligence logic to extract trends, summaries, and insights, delivered structured outputs suitable for dashboards and reporting tools.</li>
+                        <li>Smart Lead Qualification & CRM Automation - Designed AI-assisted workflows to qualify and categorize leads, automated CRM updates and workflow triggers, improved efficiency of sales and marketing operations.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h4>Frontend Technologies</h4>
+                    <ul>
+                        <li>React.js</li>
+                        <li>Next.js</li>
+                        <li>JavaScript (ES6+)</li>
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>SCSS/SASS</li>
+                        <li>Tailwind CSS</li>
+                        <li>Chakra UI</li>
+                        <li>Material-UI</li>
+                        <li>Bootstrap</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h4>State Management</h4>
+                    <ul>
+                        <li>Redux Toolkit</li>
+                        <li>Context API</li>
+                        <li>RTK Query</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h4>Automation & AI</h4>
+                    <ul>
+                        <li>n8n</li>
+                        <li>API-based AI agents</li>
+                        <li>Workflow automation</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h4>Backend Collaboration</h4>
+                    <ul>
+                        <li>REST APIs</li>
+                        <li>Python services</li>
+                        <li>Web3 APIs</li>
+                        <li>Blockchain APIs</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h4>Tools & Libraries</h4>
+                    <ul>
+                        <li>Next-UI</li>
+                        <li>Shopify Polaris</li>
+                        <li>Material Design Lite</li>
+                        <li>Gadget</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h4>No/Low Code</h4>
+                    <ul>
+                        <li>Bubble.io</li>
+                        <li>Webflow</li>
+                        <li>Zapier</li>
+                        <li>WordPress</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Education</h2>
+            <div class="education">
+                <div class="education-degree">Bachelor of Science in Computer Science</div>
+                <div class="education-school">University of South Asia</div>
+                <div class="education-date">October 2017 – July 2021</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Certifications</h2>
+            
+            <div class="project-item">
+                <div class="project-title">n8n Course: No Code AI Agent Builder</div>
+                <div class="company">Simplilearn SkillUP</div>
+                <div class="date">Completed: December 19, 2025 | Certificate Code: 9609135</div>
+                <div class="project-url">Verify Certificate: <a href="https://simpli-web.app.link/e/HqtkBHq8dZb" target="_blank">https://simpli-web.app.link/e/HqtkBHq8dZb</a></div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-title">API Authentication</div>
+                <div class="company">APISEC UNIVERSITY</div>
+                <div class="date">Completed: December 16, 2025</div>
+                <div class="project-url">Verify Certificate: <a href="https://www.credly.com/badges/5e8f4204-a994-4e1a-8b1c-0e0759275006/public_url" target="_blank">https://www.credly.com/badges/5e8f4204-a994-4e1a-8b1c-0e0759275006/public_url</a></div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-title">Soft Skills Training</div>
+                <div class="company">ICMPD (International Centre for Migration Policy Development) - Recognized by OEC & ICMPD</div>
+                <div class="date">Completed: October 17, 2025 | Training Duration: 6 Days / 1 Hour | Certificate No: a4d36d9b</div>
+                <div class="project-description">This certification is recognized by OEC & ICMPD for enhancing employability skills and career readiness.</div>
+                <div class="project-url">Verify Certificate by CNIC</div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-title">Free Full Stack Developer Course</div>
+                <div class="company">Simplilearn SkillUP</div>
+                <div class="date">Completed: December 23, 2025 | Certificate Code: 9627197</div>
+                <div class="project-url">Verify Certificate: <a href="https://simpli-web.app.link/e/ZAHAaR4qkZb" target="_blank">https://simpli-web.app.link/e/ZAHAaR4qkZb</a></div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-title">Gemini Certified Student</div>
+                <div class="company">Google for Education</div>
+                <div class="date">Issued: November 23, 2025 | Valid Through: November 23, 2028</div>
+                <div class="project-description">Awarded for demonstrating knowledge, skills, and basic competencies needed to use Google AI. Powered by Google Cloud.</div>
+                <div class="project-url">Verify Certificate: <a href="https://edu.google.accredible.com/5a169028-7832-4088-be50-3b30e9a7a8b3" target="_blank">https://edu.google.accredible.com/5a169028-7832-4088-be50-3b30e9a7a8b3</a></div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-title">Introduction to Generative AI</div>
+                <div class="company">Simplilearn SkillUP (Google Cloud Courses)</div>
+                <div class="date">Completed: December 16, 2025 | Certificate Code: 9592563</div>
+                <div class="project-url">Verify Certificate: <a href="https://simpli-web.app.link/e/98KOQybV8Yb" target="_blank">https://simpli-web.app.link/e/98KOQybV8Yb</a></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+

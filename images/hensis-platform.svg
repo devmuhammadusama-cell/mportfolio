@@ -1,0 +1,29 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad8" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#764ba2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f093fb;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="rad7" cx="70%" cy="20%">
+      <stop offset="0%" style="stop-color:rgba(255,255,255,0.2);stop-opacity:1" />
+      <stop offset="100%" style="stop-color:rgba(255,255,255,0);stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#grad8)"/>
+  <rect width="800" height="600" fill="url(#rad7)"/>
+  <ellipse cx="100" cy="150" rx="80" ry="50" fill="rgba(255,255,255,0.15)" opacity="0.5"/>
+  <ellipse cx="700" cy="450" rx="90" ry="60" fill="rgba(255,255,255,0.12)" opacity="0.5"/>
+  <rect x="60" y="60" width="680" height="480" rx="32" fill="rgba(255,255,255,0.18)"/>
+  <rect x="100" y="100" width="600" height="80" rx="18" fill="rgba(255,255,255,0.28)"/>
+  <rect x="120" y="220" width="280" height="280" rx="20" fill="rgba(255,255,255,0.22)"/>
+  <rect x="420" y="220" width="260" height="130" rx="20" fill="rgba(255,255,255,0.22)"/>
+  <rect x="420" y="370" width="125" height="130" rx="20" fill="rgba(255,255,255,0.22)"/>
+  <rect x="565" y="370" width="115" height="130" rx="20" fill="rgba(255,255,255,0.22)"/>
+  <rect x="140" y="250" width="240" height="15" rx="4" fill="rgba(255,255,255,0.35)"/>
+  <rect x="140" y="280" width="200" height="15" rx="4" fill="rgba(255,255,255,0.3)"/>
+  <rect x="140" y="310" width="220" height="15" rx="4" fill="rgba(255,255,255,0.3)"/>
+  <circle cx="180" cy="380" r="22" fill="rgba(255,255,255,0.25)"/>
+  <circle cx="240" cy="380" r="22" fill="rgba(255,255,255,0.25)"/>
+  <circle cx="300" cy="380" r="22" fill="rgba(255,255,255,0.25)"/>
+</svg>

@@ -1,0 +1,28 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="blogGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fa709a;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#fee140;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f093fb;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="blogRad2" cx="50%" cy="40%">
+      <stop offset="0%" style="stop-color:rgba(255,255,255,0.2);stop-opacity:1" />
+      <stop offset="100%" style="stop-color:rgba(255,255,255,0);stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#blogGrad2)"/>
+  <rect width="800" height="600" fill="url(#blogRad2)"/>
+  <ellipse cx="150" cy="100" rx="90" ry="60" fill="rgba(255,255,255,0.2)" opacity="0.4"/>
+  <ellipse cx="650" cy="500" rx="100" ry="70" fill="rgba(255,255,255,0.18)" opacity="0.4"/>
+  <circle cx="200" cy="200" r="70" fill="rgba(255,255,255,0.28)" stroke="rgba(255,255,255,0.5)" stroke-width="4"/>
+  <circle cx="400" cy="200" r="70" fill="rgba(255,255,255,0.28)" stroke="rgba(255,255,255,0.5)" stroke-width="4"/>
+  <circle cx="600" cy="200" r="70" fill="rgba(255,255,255,0.28)" stroke="rgba(255,255,255,0.5)" stroke-width="4"/>
+  <circle cx="300" cy="350" r="70" fill="rgba(255,255,255,0.28)" stroke="rgba(255,255,255,0.5)" stroke-width="4"/>
+  <circle cx="500" cy="350" r="70" fill="rgba(255,255,255,0.28)" stroke="rgba(255,255,255,0.5)" stroke-width="4"/>
+  <line x1="270" y1="200" x2="330" y2="200" stroke="rgba(255,255,255,0.6)" stroke-width="5"/>
+  <line x1="470" y1="200" x2="530" y2="200" stroke="rgba(255,255,255,0.6)" stroke-width="5"/>
+  <line x1="200" y1="270" x2="300" y2="280" stroke="rgba(255,255,255,0.6)" stroke-width="5"/>
+  <line x1="400" y1="270" x2="440" y2="280" stroke="rgba(255,255,255,0.6)" stroke-width="5"/>
+  <line x1="600" y1="270" x2="570" y2="280" stroke="rgba(255,255,255,0.6)" stroke-width="5"/>
+  <rect x="150" y="450" width="500" height="110" rx="20" fill="rgba(255,255,255,0.2)"/>
+</svg>

@@ -1,0 +1,33 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="blogGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#30cfd0;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#330867;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="blogRad3" cx="50%" cy="30%">
+      <stop offset="0%" style="stop-color:rgba(255,255,255,0.2);stop-opacity:1" />
+      <stop offset="100%" style="stop-color:rgba(255,255,255,0);stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#blogGrad3)"/>
+  <rect width="800" height="600" fill="url(#blogRad3)"/>
+  <ellipse cx="100" cy="150" rx="80" ry="50" fill="rgba(255,255,255,0.15)" opacity="0.4"/>
+  <ellipse cx="700" cy="450" rx="90" ry="60" fill="rgba(255,255,255,0.12)" opacity="0.4"/>
+  <circle cx="200" cy="180" r="60" fill="rgba(255,255,255,0.22)" stroke="rgba(255,255,255,0.5)" stroke-width="4"/>
+  <circle cx="400" cy="130" r="60" fill="rgba(255,255,255,0.22)" stroke="rgba(255,255,255,0.5)" stroke-width="4"/>
+  <circle cx="600" cy="180" r="60" fill="rgba(255,255,255,0.22)" stroke="rgba(255,255,255,0.5)" stroke-width="4"/>
+  <circle cx="250" cy="330" r="60" fill="rgba(255,255,255,0.22)" stroke="rgba(255,255,255,0.5)" stroke-width="4"/>
+  <circle cx="550" cy="330" r="60" fill="rgba(255,255,255,0.22)" stroke="rgba(255,255,255,0.5)" stroke-width="4"/>
+  <line x1="200" y1="180" x2="400" y2="130" stroke="rgba(255,255,255,0.5)" stroke-width="4"/>
+  <line x1="400" y1="130" x2="600" y2="180" stroke="rgba(255,255,255,0.5)" stroke-width="4"/>
+  <line x1="200" y1="180" x2="250" y2="330" stroke="rgba(255,255,255,0.5)" stroke-width="4"/>
+  <line x1="600" y1="180" x2="550" y2="330" stroke="rgba(255,255,255,0.5)" stroke-width="4"/>
+  <line x1="250" y1="330" x2="550" y2="330" stroke="rgba(255,255,255,0.5)" stroke-width="4"/>
+  <rect x="100" y="420" width="600" height="130" rx="22" fill="rgba(255,255,255,0.15)"/>
+  <circle cx="200" cy="180" r="18" fill="rgba(255,255,255,0.6)"/>
+  <circle cx="400" cy="130" r="18" fill="rgba(255,255,255,0.6)"/>
+  <circle cx="600" cy="180" r="18" fill="rgba(255,255,255,0.6)"/>
+  <circle cx="250" cy="330" r="18" fill="rgba(255,255,255,0.6)"/>
+  <circle cx="550" cy="330" r="18" fill="rgba(255,255,255,0.6)"/>
+</svg>
